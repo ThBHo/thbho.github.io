@@ -93,3 +93,9 @@ Owner chat: "COPA1 Beach Jomtien Webpage". Other chats: leave a row in the ThB.H
 - persona(u): name, 3 highlights, 2 temperaments, 3 MBTI types, computed only from side (front ≈ W, pattaya ≈ N, jomtien ≈ S — APPROXIMATE, from the floor-plate labels; confirm with a compass before calling it exact), floor band (<16 low, <36 mid, <50 high, else top), type (J = jacuzzi, P = private pool, 2BRJ = 2 beds) and price/sqm vs the same type.
 - Unit page: "บุคลิกของห้อง · MBTI" + "ฮวงจุ้ย" (facing, Bagua element, sun, decor tones) + Destiny CTA. Cards: MBTI chips. Home section #match (HAIP panel + Destiny card), nav "MBTI · ดวง", views #/match and #/destiny[/CODE].
 - Birth data is computed in the browser only; the client profile is the shared localStorage "hai-profile".
+
+## Languages (Thor, 2 Dec 2026: 7 languages)
+- TH · EN · 中文 (zh) · RU · 한국어 (ko) · 日本語 (ja) · DE. Chosen from the buyer/tenant data: China + Russia = top foreign condo buyers, Korea top-5 visitors, Japanese EEC staff rent, Germany #3 buyers in Chonburi.
+- TH and EN stay inline in I18N; the other five load on demand from `copa1-img/i18n/<lang>.json` ({main, qt, sc, hai, zone}); missing keys fall back to EN. Bump `I18N_V` when those files change.
+- When you add or change a TH/EN key, add it to all five JSON files too (same {placeholders}). Translations were written by Claude (AI) on 2 Dec 2026 and still need a native-speaker read before big campaigns.
+- Switcher is a <select id="langSel"> in the header; ?lang=xx works; choice saved in localStorage copa1-lang. hai/destiny.js and hai/profile.js fall back to EN for DE (they have th/en/zh/ko/ja/ru).
