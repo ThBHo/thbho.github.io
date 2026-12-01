@@ -22,6 +22,16 @@ Owner chat: "Coral Reef Sale Page". Other chats: leave a row in the ThB.Ho Updat
 - Brand footer (real estate work): WIDEROOMS house logo + link https://thbho.com/EngWiderooms.html, and the th.ho logo +
   link to Hybrid AI by ThB.Ho https://thbho.com/AIGymmateXFactory.html (logos in ccr-img/brand/).
 
+## Languages (Thor, 2 Dec 2026: 7 languages, same as COPA1)
+- TH · EN · 中文 (zh) · RU · 한국어 (ko) · 日本語 (ja) · DE. One dropdown (#langSel) in the header; ?lang=xx works; choice saved
+  in localStorage ccr.lang. Currency follows the language (DE → EUR) unless the user picks another.
+- TH and EN stay inline in I18N; the other five load on demand from `ccr-img/i18n/<lang>.json`
+  ({main, levels, pf?, hai?, zone?}); missing keys fall back to EN. Bump `I18N_V` when those files change.
+- When you add or change a TH/EN key, add it to all five JSON files too (same {placeholders}, same <b> and \n).
+  Translations were written by Claude (AI) on 2 Dec 2026 and still need a native-speaker read before big campaigns.
+- hai/destiny.js and hai/profile.js have no German; DE shows their built-in text in English apart from the keys the
+  page passes in (hai/pf in de.json).
+
 ## Photos
 - Show-unit photos live in `ccr-img/show/{prefix}-{n}.jpg`, 1400×1050 (4:3), listed in `SHOW` in the page:
   `kit: [prefix, photo order, label, (optional) numbers whose window view is simulated]`. First in the order = card cover.

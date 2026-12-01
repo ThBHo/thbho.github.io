@@ -76,12 +76,8 @@ h1,h2,h3{font-family:var(--f-display);font-weight:600;line-height:1.2;margin:0;c
 .tb-right{margin-left:auto;display:flex;align-items:center;gap:8px}
 .savedbtn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-weight:600;font-size:13px;color:var(--navy)}
 .savedbtn b{font-family:var(--f-mono);background:var(--gold);color:var(--onaccent);border-radius:999px;padding:0 7px;font-size:12px}
-.langs{display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
-.langs button{border:0;background:none;border-radius:999px;padding:4px 9px;font:600 11.5px var(--f-mono);color:var(--muted);cursor:pointer}
-.langs button[aria-pressed="true"]{background:var(--navy);color:var(--bg)}
-.langsel{display:none;height:36px;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:0 10px;font-size:13px}
-@media (max-width:820px){.langs{display:none}.langsel{display:block}.brand .sep,.brand .txt{display:none}}
-.soon{background:var(--chip);font-size:12.5px;padding:8px 0;color:var(--muted)}
+.langsel{display:block;max-width:140px;cursor:pointer;height:36px;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:0 10px;font-size:13px}
+@media (max-width:820px){.brand .sep,.brand .txt{display:none}}
 
 /* hero carousel */
 .phero{position:relative;height:min(78vh,640px);min-height:440px;overflow:hidden;background:#0B1B2C;color:#fff}
@@ -489,14 +485,12 @@ table.cmpt{border-collapse:separate;border-spacing:0;width:100%;font-size:14px}
     <a class="brand" href="#" data-home="1" aria-label="Copacabana Coral Reef Jomtien"><img src="ccr-img/logo-copa-coral-reef.png" alt="Copacabana Coral Reef"><span class="sep"></span><span class="txt"><b>Coral Reef Jomtien</b><small data-i18n="v2.tagline"></small></span></a>
     <div class="tb-right">
       <button class="savedbtn" id="savedBtn" type="button"><span aria-hidden="true">♥</span><span data-i18n="v2.saved"></span><b id="savedN">0</b></button>
-      <div class="langs" id="langs" role="group" aria-label="Language"></div>
       <select class="langsel" id="langSel" aria-label="Language"></select>
       <select class="cursel" id="curSel" aria-label="Currency"></select>
     </div>
   </div>
 </header>
 <div class="draftbar" role="note"><b>PAGE UNDER DEVELOPMENT · DRAFT01</b><span>หน้านี้อยู่ระหว่างพัฒนา ข้อมูลและภาพอาจเปลี่ยนแปลง</span></div>
-<div class="soon" id="soon" hidden><div class="wrap" id="soonT"></div></div>
 
 <main id="mainView">
 <section class="phero" id="phero" aria-roledescription="carousel" aria-label="Copacabana Coral Reef Jomtien">
@@ -802,7 +796,8 @@ let S={lang:"th",q:0,t:"",kit:"",face:"",v:"",fl:"",b:"",floor:"",shown:8,page:8
 const $=id=>document.getElementById(id);
 function T(k,vars){const d=I18N[S.lang]||I18N.en;let s=(d[k]??I18N.en[k]??k);if(vars)for(const x in vars)s=s.split("{"+x+"}").join(vars[x]);return s}
 const L=()=>(S.lang==="th"?"th":"en");
-const fmt=n=>Math.round(n).toLocaleString("en-US");
+const LOC={th:"th-TH",en:"en-GB",zh:"zh-CN",ru:"ru-RU",ko:"ko-KR",ja:"ja-JP",de:"de-DE"};
+const fmt=n=>Math.round(n).toLocaleString(S.lang==="th"||S.lang==="en"?"en-US":(LOC[S.lang]||"en-US"));
 const mb=n=>(n/1e6).toFixed(2);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function sget(k){try{return localStorage.getItem(k)}catch(e){return null}}
@@ -1019,7 +1014,7 @@ Object.assign(I18N.en,{
 "mx.cta":"Buyer ready to visit?"
 });
 
-const LANGS=[["th","ไทย"],["en","EN"],["zh","中文"],["ru","RU"],["ko","한국어"],["ja","日本語"]];
+const LANGS=[["th","TH ไทย"],["en","EN English"],["zh","中文"],["ru","RU Русский"],["ko","한국어"],["ja","日本語"],["de","DE Deutsch"]];
 Object.assign(S,{view:"",type:"",quota:"",bud:"",sort:"rec",show:false,onlySaved:false,table:false,floor:"",shown:12,q2:""});
 const PAGE=12;
 const GRP=["NT","NF","SJ","SP"];
@@ -1047,15 +1042,15 @@ function card(r,extra){const p=persona(r),ph=photoOf(r);
 
 
 /* ---------- currency: daily reference rates (Frankfurter, central-bank data), THB stays the selling price ---------- */
-const CURS=[["THB","฿ THB"],["USD","$ USD"],["CNY","CN¥ CNY"],["RUB","₽ RUB"],["KRW","₩ KRW"],["JPY","JP¥ JPY"]];
-const CURSYM={USD:"$",CNY:"CN¥",RUB:"₽",KRW:"₩",JPY:"JP¥"};
-const CUR_BY_LANG={th:"THB",en:"USD",zh:"CNY",ru:"RUB",ko:"KRW",ja:"JPY"};
-const FX_FALLBACK={date:"2026-11-03",live:false,r:{USD:0.029638,CNY:0.19729,RUB:2.4052,KRW:39.748,JPY:4.6815}}; // Frankfurter, base THB, 3 Nov 2026
+const CURS=[["THB","฿ THB"],["USD","$ USD"],["CNY","CN¥ CNY"],["RUB","₽ RUB"],["KRW","₩ KRW"],["JPY","JP¥ JPY"],["EUR","€ EUR"]];
+const CURSYM={USD:"$",CNY:"CN¥",RUB:"₽",KRW:"₩",JPY:"JP¥",EUR:"€"};
+const CUR_BY_LANG={th:"THB",en:"USD",zh:"CNY",ru:"RUB",ko:"KRW",ja:"JPY",de:"EUR"};
+const FX_FALLBACK={date:"2026-11-03",live:false,r:{USD:0.029638,CNY:0.19729,RUB:2.4052,KRW:39.748,JPY:4.6815,EUR:0.0255}}; // Frankfurter, base THB, 3 Nov 2026 (EUR added 2 Dec 2026, approximate; the live rate replaces it on load)
 let FX=FX_FALLBACK;S.cur="";
 const curNow=()=>S.cur||CUR_BY_LANG[S.lang]||"THB";
 function fxFmt(thb,cur){cur=cur||curNow();if(cur==="THB"||!FX.r[cur])return "";
  return CURSYM[cur]+new Intl.NumberFormat("en-US",{maximumSignificantDigits:3}).format(thb*FX.r[cur])}
-function fxDate(){try{return new Date(FX.date+"T00:00:00").toLocaleDateString(S.lang==="th"?"th-TH":S.lang==="en"?"en-GB":S.lang,{day:"numeric",month:"short",year:"numeric"})}catch(e){return FX.date}}
+function fxDate(){try{return new Date(FX.date+"T00:00:00").toLocaleDateString(LOC[S.lang]||"en-GB",{day:"numeric",month:"short",year:"numeric"})}catch(e){return FX.date}}
 function fxNote(){return T("v2.fxNote",{d:fxDate(),s:T(FX.live?"v2.fxLive":"v2.fxFb")})}
 const fxLine=thb=>{const v=fxFmt(thb);return v?`<span class="fx">≈ ${v}</span>`:""};
 function parseFX(js){const r={};const rows=Array.isArray(js)?js:(js&&Array.isArray(js.rates)?js.rates:null);
@@ -1063,16 +1058,14 @@ function parseFX(js){const r={};const rows=Array.isArray(js)?js:(js&&Array.isArr
  const date=(rows&&rows[0]&&rows[0].date)||(js&&js.date)||"";return Object.keys(r).length&&date?{date,r,live:true}:null}
 async function loadFX(){try{const c=JSON.parse(sget("ccr.fx")||"null");if(c&&c.r&&c.t&&Date.now()-c.t<6*3600e3){FX={date:c.date,r:c.r,live:true};return}}catch(e){}
  try{const ac=new AbortController();const to=setTimeout(()=>ac.abort(),7000);
-  const res=await fetch("https://api.frankfurter.dev/v2/rates?base=THB&quotes=USD,CNY,RUB,KRW,JPY",{signal:ac.signal});clearTimeout(to);
+  const res=await fetch("https://api.frankfurter.dev/v2/rates?base=THB&quotes=USD,CNY,RUB,KRW,JPY,EUR",{signal:ac.signal});clearTimeout(to);
   const v=parseFX(await res.json());if(v){FX={...v,r:{...FX_FALLBACK.r,...v.r}};sset("ccr.fx",JSON.stringify({date:v.date,r:FX.r,t:Date.now()}));renderAll();route()}}catch(e){}}
 function renderCur(){$("curSel").innerHTML=CURS.map(([k,l])=>`<option value="${k}"${curNow()===k?" selected":""}>${l}</option>`).join("");$("curNote").textContent=fxNote()}
 /* ---------- top bar, language ---------- */
 function renderLangs(){
- $("langs").innerHTML=LANGS.map(([k,l])=>`<button type="button" data-lang="${k}" aria-pressed="${S.lang===k}">${l}</button>`).join("");
  $("langSel").innerHTML=LANGS.map(([k,l])=>`<option value="${k}"${S.lang===k?" selected":""}>${l}</option>`).join("")}
 function applyI18n(){document.documentElement.lang=S.lang;
  document.querySelectorAll("[data-i18n]").forEach(el=>{el.textContent=T(el.dataset.i18n)});
- const soon=["zh","ru","ko","ja"].includes(S.lang);$("soon").hidden=!soon;$("soonT").textContent=soon?I18N.th.soon+" · "+I18N.en.soon:"";
  $("fQ").placeholder=T("v2.q");$("savedN").textContent=S.saved.length;$("mLine").href=lineURL(T("v2.lineMsg0"))}
 
 /* ---------- hero carousel ---------- */
@@ -1090,7 +1083,7 @@ function autoSlide(){clearInterval(slideT);if(matchMedia("(prefers-reduced-motio
 
 /* ---------- intro, video ---------- */
 function renderIntro(){
- $("facList").innerHTML=LEVELS.map(l=>`<li><span><b>${l[L()][0]}</b> · ${l[L()][1].split(" · ").slice(0,4).join(" · ")}</span></li>`).join("");
+ $("facList").innerHTML=LEVELS.map(l=>{const v=l[S.lang]||l.en;return `<li><span><b>${v[0]}</b> · ${v[1].split(" · ").slice(0,4).join(" · ")}</span></li>`}).join("");
  $("vbox").innerHTML=LIVE?`<iframe src="https://www.youtube-nocookie.com/embed/6ME6fIToS-o" title="Copacabana Coral Reef Jomtien" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
  :`<img src="ccr-img/r-tower.jpg" alt="" loading="lazy"><span class="ptag">${T("tag.render")}</span><a class="play" href="https://youtu.be/6ME6fIToS-o" target="_blank" rel="noopener" aria-label="${T("prog.video")}">▶</a>`}
 
@@ -1105,7 +1098,7 @@ function renderFeatured(){const dc=$("dsHome");if(dc)dc.innerHTML=dsCardHTML();$
 
 /* ---------- overview + tower ---------- */
 function renderTiles(){const sea=DATA.filter(r=>r[1]<2).length,pool=DATA.filter(r=>TI[r[4]][2]>0).length,kits=new Set(DATA.map(r=>r[4])).size,show=new Set(DATA.filter(r=>SHOW[r[4]]).map(r=>SHOW[r[4]][0])).size;
- $("tiles").innerHTML=[[DATA.length,"v2.tUnits"],["฿"+mb(Math.min(...DATA.map(r=>r[6])))+(S.lang==="th"?" ล.":"M"),"v2.tFrom",1],[kits,"v2.tKits"],[sea,"v2.tSea"],[pool,"v2.tPool"],[show,"v2.tShow"]].map(([v,k,g])=>`<div class="tile"><b class="${g?"g":""}">${v}</b><span>${T(k)}</span></div>`).join("")}
+ $("tiles").innerHTML=[[DATA.length,"v2.tUnits"],["฿"+mb(Math.min(...DATA.map(r=>r[6])))+(S.lang==="th"?" ล.":S.lang==="en"?"M":" "+T("u.mb")),"v2.tFrom",1],[kits,"v2.tKits"],[sea,"v2.tSea"],[pool,"v2.tPool"],[show,"v2.tShow"]].map(([v,k,g])=>`<div class="tile"><b class="${g?"g":""}">${v}</b><span>${T(k)}</span></div>`).join("")}
 function renderTower(){const rows=filtered(true);const by={};rows.forEach(r=>(by[r[2]]??=[]).push(r));
  $("trows").innerHTML=ALLFLOORS.filter(f=>DATA.some(r=>r[2]===f)).map(f=>{const a=(by[f]||[]).sort((x,y)=>x[1]-y[1]);
  return `<button type="button" class="trow" data-floor="${f}" aria-pressed="${S.floor===f}" ${a.length?"":"disabled"} aria-label="${T("floorN",{f})}: ${a.length}"><span class="f">${f}</span><span class="sq">${a.map(r=>`<i class="v${r[1]}"></i>`).join("")}</span><span class="c">${a.length||""}</span></button>`}).join("")}
@@ -1296,7 +1289,7 @@ const leftKit=r=>LEFT.kit[r[4]],leftKV=r=>LEFT.kv[r[4]+"|"+r[1]];
 /* ---------- 2. post image (1080×1350) ---------- */
 const imgCache={};
 function loadImg(src){return imgCache[src]??=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src})}
-function words(s){try{return [...new Intl.Segmenter(S.lang==="th"?"th":"en",{granularity:"word"}).segment(s)].map(x=>x.segment)}catch(e){return s.split(/(\s+)/)}}
+function words(s){try{return [...new Intl.Segmenter(S.lang,{granularity:"word"}).segment(s)].map(x=>x.segment)}catch(e){return s.split(/(\s+)/)}}
 function wrap(ctx,s,maxW,maxLines){const out=[];let line="";for(const w of words(s)){const t=line+w;if(ctx.measureText(t).width>maxW&&line.trim()){out.push(line.trim());line=w.trimStart()}else line=t}if(line.trim())out.push(line.trim());
  if(maxLines&&out.length>maxLines){out.length=maxLines;let l=out[maxLines-1];while(l&&ctx.measureText(l+"…").width>maxW)l=l.slice(0,-1);out[maxLines-1]=l+"…"}return out}
 function qrCanvas(text,size){try{if(window.QRious)return new QRious({value:text,size,level:"M",background:"#ffffff",foreground:"#0E2F52",padding:0}).canvas}catch(e){}return null}
@@ -1341,7 +1334,7 @@ async function sharePost(){if(!POST)return;try{const blob=await new Promise(ok=>
 
 /* ---------- 3. quotation sheet (A4, one page) ---------- */
 function quoteHTML(r){const p=persona(r),t=TI[r[4]],f=fees(r),d=new Date();
- const ds=d.toLocaleDateString(S.lang==="th"?"th-TH":"en-GB",{day:"numeric",month:"short",year:"numeric"});
+ const ds=d.toLocaleDateString(LOC[S.lang]||"en-GB",{day:"numeric",month:"short",year:"numeric"});
  const ref=`CCR-${r[0]}-${d.getFullYear()}${String(d.getMonth()+1).padStart(2,"0")}${String(d.getDate()).padStart(2,"0")}`;
  const q=qrCanvas(unitURL(r[0]),220);const qsrc=q?q.toDataURL():"";
  const row=(k,v)=>`<tr><td>${k}</td><td>${v}</td></tr>`;
@@ -1453,9 +1446,17 @@ function saveToggle(c){S.saved=isSaved(c)?S.saved.filter(x=>x!==c):[...S.saved,c
  document.querySelectorAll(`[data-save="${c}"]`).forEach(b=>{b.setAttribute("aria-pressed",isSaved(c));if(b.classList.contains("btn"))b.textContent="♥ "+(isSaved(c)?T("v2.aSaved"):T("v2.aSave"))});
  if(S.onlySaved&&!document.body.classList.contains("sub-mode")){renderTower();renderList()}
  renderCmpBar();if($("cmp").open)openCompare(CMP.shared)}
+/* 7 languages (Thor 2 Dec 2026, as COPA1): TH + EN inline; zh ru ko ja de load on demand from ccr-img/i18n/<lang>.json
+   ({main, levels, pf?, hai?, zone?}); missing keys fall back to EN. Bump I18N_V when those files change. */
+const I18N_V="20261202",LOADING={};
+function loadLang(l){if(l==="th"||l==="en"||I18N[l])return Promise.resolve(true);
+ return LOADING[l]||(LOADING[l]=fetch("ccr-img/i18n/"+l+".json?v="+I18N_V).then(r=>r.json()).then(d=>{I18N[l]=d.main;
+  if(d.levels)LEVELS.forEach(x=>{if(d.levels[x.k])x[l]=d.levels[x.k]});
+  if(d.pf)PF_TEXT[l]=d.pf;if(d.zone)DS_ZONE[l]=d.zone;
+  if(d.hai&&window.HAI_HOST)HAI_HOST.TEXT[l]=Object.assign({},HAI_HOST.TEXT[l]||{},d.hai);return true}).catch(()=>{delete LOADING[l];return false}))}
 function setLang(l){if(!LANGS.some(x=>x[0]===l))l="th";S.lang=l;sset("ccr.lang",l);
  try{const u=new URL(location.href);u.searchParams.set("lang",l);history.replaceState(null,"",u)}catch(e){}
- renderAll();route()}
+ loadLang(l).then(ok=>{if(S.lang!==l)return;if(!ok)S.lang="en";renderAll();route()})}
 function renderAll(){renderLangs();renderCur();applyI18n();renderSlides();renderIntro();renderLegend();mountPF("pfHome");renderFeatured();renderTiles();renderToolbar();renderTower();renderList();renderFaq();renderCmpBar();if($("cmp").open)openCompare(CMP.shared)}
 
 document.addEventListener("click",async e=>{const t=e.target;
@@ -1514,7 +1515,7 @@ window.addEventListener("hashchange",route);window.addEventListener("popstate",r
  let l=null;try{l=new URL(location.href).searchParams.get("lang")}catch(e){}
  S.lang=LANGS.some(x=>x[0]===l)?l:(sget("ccr.lang")||"th");if(!LANGS.some(x=>x[0]===S.lang))S.lang="th";
  S.cur=sget("ccr.cur")||"";if(S.cur&&!CURS.some(x=>x[0]===S.cur))S.cur="";
- renderAll();route();autoSlide();loadFX()})();
+ loadLang(S.lang).then(ok=>{if(!ok)S.lang="en";renderAll();route();autoSlide();loadFX()})})();
 </script>
 
 </body>
