@@ -850,7 +850,7 @@ const dShort=d=>{const x=new Date(d+"T00:00:00"), o={day:"numeric",month:"short"
 /* currency (Thor 2 Dec 2026, same as Coral Reef): daily reference rates from Frankfurter (central-bank data); THB stays the selling price */
 const CURS=[["THB","฿ THB"],["USD","$ USD"],["CNY","CN¥ CNY"],["RUB","₽ RUB"],["KRW","₩ KRW"],["JPY","JP¥ JPY"],["EUR","€ EUR"]];
 const CURSYM={USD:"$",CNY:"CN¥",RUB:"₽",KRW:"₩",JPY:"JP¥",EUR:"€"}, CUR_BY_LANG={th:"THB",en:"USD",zh:"CNY",ru:"RUB",ko:"KRW",ja:"JPY",de:"EUR"};
-const FX_FALLBACK={date:"2026-11-03",live:false,r:{USD:0.029638,CNY:0.19729,RUB:2.4052,KRW:39.748,JPY:4.6815,EUR:0.0255}};
+const FX_FALLBACK={date:"2026-12-01",live:false,r:{USD:0.029523,CNY:0.19634,RUB:2.4353,KRW:39.21,JPY:4.717,EUR:0.027066}}; // Frankfurter base THB, 1 Dec 2026
 let FX=FX_FALLBACK, CUR=""; try{CUR=localStorage.getItem("copa1-cur")||"";}catch(e){}
 const curNow=()=>CUR||CUR_BY_LANG[LANG]||"THB";
 function fxFmt(thb){const c=curNow(); if(c==="THB"||!FX.r[c]||!thb) return ""; return CURSYM[c]+new Intl.NumberFormat("en-US",{maximumSignificantDigits:3}).format(thb*FX.r[c]);}
