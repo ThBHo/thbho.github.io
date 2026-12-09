@@ -61,3 +61,11 @@ Owner chat: "Riviera by Clare Resale Webpage". Other chats: leave a row in the T
 - Main 2·7·9, second 8·0·3, avoid 5 (as a count, first/last digit or digit sum). Hero 7 slides (R2 has 7) · 7 s per slide.
 - Never change real numbers: unit counts, owner prices, promo prices, market data.
 - New prices or money terms (quotation validity, fees, %) only after Thor confirms. Documents already sent stay as sent; apply to the next version.
+
+## Back office (R2BackOffice.html, 9 Dec 2026)
+- `R2BackOffice.html` + `agents/r2/backoffice.js` + `backoffice.css`: six team tools that read only the public unit data in
+  `data.js` (FB post, health check, price-drop notice, compare, content ideas, CSV). noindex, no login, no customer data.
+  It reads `data.js` and `pages.json` live, so price or unit changes show up without a rebuild; bump its `?v=` when its own files change.
+- The poster's name and number come from localStorage `r2.quoteBy` (same as the quotation); never hard-code Clare contacts in it.
+- Tools that need customers or deals (follow-up, new unit → matching customer, agent score, referral summary) wait for a
+  team login and a private database on Clare's own account; never put customer data in this repo.
