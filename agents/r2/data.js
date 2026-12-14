@@ -177,7 +177,8 @@ function layoutFor(u){
   return null;
 }
 
-const HIGHLIGHTS = { month: "2026-10", units: ["36E09", "19E02", "18E10", "14E10", "8A06", "9A02"] };
+/* Dec 2026: 2 of 6 changed from Oct (18E10, 14E10 out; 17A06, 14E05 in) so the set has a studio and no repeated layout. */
+const HIGHLIGHTS = { month: "2026-12", units: ["36E09", "19E02", "17A06", "14E05", "8A06", "9A02"] };
 
 /* Units taken off the page for now (8A05 booked, 9A04 sold — Oct 27 2026). Their data stays in this file;
    delete a code here to put the unit back everywhere. */
