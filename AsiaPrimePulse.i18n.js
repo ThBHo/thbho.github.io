@@ -86,19 +86,19 @@ window.PULSE_TR={
 "Валовая доходность премиального жилья: Бангкок и Токио (Savills, июнь 2026; Токио рассчитан по данным Savills)",
 "Rentabilidad bruta prime: Bangkok frente a Tokio (Savills, jun. 2026; Tokio calculado con datos de Savills)"
 ],
-"Prime price change, 12 months to Q2 2026: Tokyo vs Bangkok (Knight Frank)": [
-"高端房价 12 个月变化（截至 2026 年第二季度）：东京 vs 曼谷（Knight Frank）",
-"고급 주택 가격 12개월 변동(2026년 2분기까지): 도쿄 vs 방콕(Knight Frank)",
-"高級住宅価格の12か月変化（2026年第2四半期まで）：東京 vs バンコク（Knight Frank）",
-"Изменение цен на премиальное жильё за 12 месяцев (до 2 кв. 2026): Токио и Бангкок (Knight Frank)",
-"Variación del precio prime en 12 meses (hasta el 2T 2026): Tokio frente a Bangkok (Knight Frank)"
+"Prime price change, 12 months to Q3 2026: Tokyo vs Bangkok (Knight Frank)": [
+"高端房价 12 个月变化（截至 2026 年第三季度）：东京 vs 曼谷（Knight Frank）",
+"고급 주택 가격 12개월 변동(2026년 3분기까지): 도쿄 vs 방콕(Knight Frank)",
+"高級住宅価格の12か月変化（2026年第3四半期まで）：東京 vs バンコク（Knight Frank）",
+"Изменение цен на премиальное жильё за 12 месяцев (до 3 кв. 2026): Токио и Бангкок (Knight Frank)",
+"Variación del precio prime en 12 meses (hasta el 3T 2026): Tokio frente a Bangkok (Knight Frank)"
 ],
-"Value of Thai condos bought by Russians in H1 2026, now No. 2 after China (REIC)": [
-"2026 年上半年俄罗斯买家购买泰国公寓的金额，现居第 2，仅次于中国（REIC）",
-"2026년 상반기 러시아인이 산 태국 콘도 금액, 현재 중국에 이어 2위(REIC)",
-"2026年上半期にロシア人が購入したタイのコンドミニアム金額。中国に次ぐ2位に（REIC）",
-"Объём покупок тайских кондо россиянами в 1 п/г 2026; теперь № 2 после Китая (REIC)",
-"Valor de los condominios tailandeses comprados por rusos en el 1S 2026, ahora n.º 2 tras China (REIC)"
+"Value of Thai condos bought by Russians in Q3 2026, year on year; still No. 2 after China (REIC)": [
+"2026 年第三季度俄罗斯买家购买泰国公寓的金额同比变化，仍居第 2，仅次于中国（REIC）",
+"2026년 3분기 러시아인이 산 태국 콘도 금액 전년 대비 변화, 여전히 중국에 이어 2위(REIC)",
+"2026年第3四半期にロシア人が購入したタイのコンドミニアム金額の前年比。引き続き中国に次ぐ2位（REIC）",
+"Объём покупок тайских кондо россиянами в 3 кв. 2026 г/г; по-прежнему № 2 после Китая (REIC)",
+"Valor de los condominios tailandeses comprados por rusos en el 3T 2026, interanual; sigue n.º 2 tras China (REIC)"
 ],
 "What US$1m buys": [
 "100 万美元能买多少",
@@ -268,19 +268,19 @@ window.PULSE_TR={
 "Динамика цен: Азия расходится, Таиланд делится на два рынка",
 "Tendencias de precios: Asia diverge y Tailandia se divide en dos"
 ],
-"In the 12 months to Q2 2026 Tokyo rose <b class=\"num\">+50.7%</b> while Beijing fell <b class=\"num\">−8.4%</b>. Bangkok was flat (+0.4% on Knight Frank) and Savills measured a fall of more than 5% in H1 2026, so the fair summary is \"flat to slightly down\". Over five years, a million dollars bought 66% less space in Dubai and 41% less in Tokyo, while Bangkok's CBD average slipped slightly. The baht's slide from 31.55 to about 33.55 per dollar in 2026 cut dollar prices by a further ~6%.": [
-"截至 2026 年第二季度的 12 个月里，东京上涨 <b class=\"num\">+50.7%</b>，北京下跌 <b class=\"num\">−8.4%</b>。曼谷基本持平（Knight Frank 为 +0.4%），Savills 测得 2026 年上半年下跌超过 5%，因此合理的结论是\"持平至小幅下跌\"。五年间，100 万美元在迪拜能买的面积减少 66%，在东京减少 41%，而曼谷市中心平均价略有下滑。2026 年泰铢从 31.55 贬至约 33.55 兑 1 美元，美元计价又便宜了约 6%。",
-"2026년 2분기까지 12개월 동안 도쿄는 <b class=\"num\">+50.7%</b> 올랐고 베이징은 <b class=\"num\">−8.4%</b> 내렸습니다. 방콕은 보합(Knight Frank 기준 +0.4%)이었고 Savills는 2026년 상반기에 5% 넘게 하락했다고 측정해, \"보합 또는 소폭 하락\"이 공정한 요약입니다. 5년 동안 100만 달러로 살 수 있는 면적은 두바이에서 66%, 도쿄에서 41% 줄었지만 방콕 도심 평균은 약간 내렸습니다. 2026년 바트화가 달러당 31.55에서 약 33.55로 약세를 보이며 달러 기준 가격이 약 6% 더 낮아졌습니다.",
-"2026年第2四半期までの12か月で東京は<b class=\"num\">+50.7%</b>上昇、北京は<b class=\"num\">−8.4%</b>下落しました。バンコクは横ばい（Knight Frankで+0.4%）、Savillsは2026年上半期に5%超の下落を計測しており、「横ばいからやや下落」が妥当なまとめです。5年間で100万ドルで買える広さはドバイで66%、東京で41%減りましたが、バンコク中心部の平均はわずかに下がりました。2026年にバーツが1ドル31.55から約33.55に下落し、ドル建て価格はさらに約6%安くなりました。",
-"За 12 месяцев до 2 кв. 2026 Токио вырос на <b class=\"num\">+50,7%</b>, Пекин упал на <b class=\"num\">−8,4%</b>. Бангкок остался на месте (+0,4% по Knight Frank), а Savills зафиксировал падение более чем на 5% в 1 п/г 2026, поэтому честный итог — «на месте или слегка вниз». За пять лет миллион долларов стал покупать на 66% меньше площади в Дубае и на 41% меньше в Токио, а средняя цена в центре Бангкока немного снизилась. Ослабление бата с 31,55 до примерно 33,55 за доллар в 2026 году удешевило цены в долларах ещё примерно на 6%.",
-"En los 12 meses hasta el 2T 2026, Tokio subió un <b class=\"num\">+50,7%</b> y Pekín cayó un <b class=\"num\">−8,4%</b>. Bangkok se mantuvo estable (+0,4% según Knight Frank) y Savills midió una caída de más del 5% en el 1S 2026, así que el resumen justo es «estable o ligeramente a la baja». En cinco años, un millón de dólares compró un 66% menos de espacio en Dubái y un 41% menos en Tokio, mientras que el promedio del centro de Bangkok bajó un poco. La caída del baht de 31,55 a unos 33,55 por dólar en 2026 abarató los precios en dólares otro ~6%."
+"In the 12 months to Q3 2026 Manila led Asia at <b class=\"num\">+16.4%</b> while Beijing fell <b class=\"num\">−6.6%</b>; Tokyo, up 50.7% a quarter earlier, swung to −4.6% after a 17.6% one-quarter drop. Bangkok was flat (+1.3% on Knight Frank) and Savills measured a fall of more than 5% in H1 2026, so the fair summary is \"flat to slightly down\". Over five years, a million dollars bought 66% less space in Dubai and 41% less in Tokyo, while Bangkok's CBD average slipped slightly. The baht's slide from 31.55 to about 33.90 per dollar in 2026 cut dollar prices by a further ~7%.": [
+"截至 2026 年第三季度的 12 个月里，马尼拉以 <b class=\"num\">+16.4%</b> 领跑亚洲，北京下跌 <b class=\"num\">−6.6%</b>；东京上一季度还上涨 50.7%，单季下跌 17.6% 后转为 −4.6%。曼谷基本持平（Knight Frank 为 +1.3%），Savills 测得 2026 年上半年下跌超过 5%，因此合理的结论是\"持平至小幅下跌\"。五年间，100 万美元在迪拜能买的面积减少 66%，在东京减少 41%，而曼谷市中心平均价略有下滑。2026 年泰铢从 31.55 贬至约 33.90 兑 1 美元，美元计价又便宜了约 7%。",
+"2026년 3분기까지 12개월 동안 마닐라가 <b class=\"num\">+16.4%</b>로 아시아 1위였고 베이징은 <b class=\"num\">−6.6%</b> 내렸습니다. 한 분기 전 50.7% 올랐던 도쿄는 한 분기에 17.6% 떨어져 −4.6%로 돌아섰습니다. 방콕은 보합(Knight Frank 기준 +1.3%)이었고 Savills는 2026년 상반기에 5% 넘게 하락했다고 측정해, \"보합 또는 소폭 하락\"이 공정한 요약입니다. 5년 동안 100만 달러로 살 수 있는 면적은 두바이에서 66%, 도쿄에서 41% 줄었지만 방콕 도심 평균은 약간 내렸습니다. 2026년 바트화가 달러당 31.55에서 약 33.90으로 약세를 보이며 달러 기준 가격이 약 7% 더 낮아졌습니다.",
+"2026年第3四半期までの12か月ではマニラが<b class=\"num\">+16.4%</b>でアジア首位、北京は<b class=\"num\">−6.6%</b>下落しました。前四半期に50.7%上昇していた東京は、1四半期で17.6%下がり−4.6%に転じました。バンコクは横ばい（Knight Frankで+1.3%）、Savillsは2026年上半期に5%超の下落を計測しており、「横ばいからやや下落」が妥当なまとめです。5年間で100万ドルで買える広さはドバイで66%、東京で41%減りましたが、バンコク中心部の平均はわずかに下がりました。2026年にバーツが1ドル31.55から約33.90に下落し、ドル建て価格はさらに約7%安くなりました。",
+"За 12 месяцев до 3 кв. 2026 лидером Азии стала Манила с <b class=\"num\">+16.4%</b>, Пекин упал на <b class=\"num\">−6.6%</b>; Токио, кварталом ранее выросший на 50,7%, после падения на 17,6% за один квартал ушёл в −4,6%. Бангкок остался на месте (+1,3% по Knight Frank), а Savills зафиксировал падение более чем на 5% в 1 п/г 2026, поэтому честный итог — «на месте или слегка вниз». За пять лет миллион долларов стал покупать на 66% меньше площади в Дубае и на 41% меньше в Токио, а средняя цена в центре Бангкока немного снизилась. Ослабление бата с 31,55 до примерно 33,90 за доллар в 2026 году удешевило цены в долларах ещё примерно на 7%.",
+"En los 12 meses hasta el 3T 2026, Manila lideró Asia con un <b class=\"num\">+16.4%</b> y Pekín cayó un <b class=\"num\">−6.6%</b>; Tokio, que un trimestre antes subía un 50,7%, pasó a −4,6% tras caer un 17,6% en un solo trimestre. Bangkok se mantuvo estable (+1,3% según Knight Frank) y Savills midió una caída de más del 5% en el 1S 2026, así que el resumen justo es «estable o ligeramente a la baja». En cinco años, un millón de dólares compró un 66% menos de espacio en Dubái y un 41% menos en Tokio, mientras que el promedio del centro de Bangkok bajó un poco. La caída del baht de 31,55 a unos 33,90 por dólar en 2026 abarató los precios en dólares otro ~7%."
 ],
-"Prime price change over 12 months (to Q2 2026)": [
-"高端房价 12 个月变化（截至 2026 年第二季度）",
-"12개월 고급 주택 가격 변동(2026년 2분기까지)",
-"12か月の高級住宅価格の変化（2026年第2四半期まで）",
-"Изменение цен на премиальное жильё за 12 месяцев (до 2 кв. 2026)",
-"Variación del precio prime en 12 meses (hasta el 2T 2026)"
+"Prime price change over 12 months (to Q3 2026)": [
+"高端房价 12 个月变化（截至 2026 年第三季度）",
+"12개월 고급 주택 가격 변동(2026년 3분기까지)",
+"12か月の高級住宅価格の変化（2026年第3四半期まで）",
+"Изменение цен на премиальное жильё за 12 месяцев (до 3 кв. 2026)",
+"Variación del precio prime en 12 meses (hasta el 3T 2026)"
 ],
 "Knight Frank Prime Global Cities Index · dashed line = global average +2.6%": [
 "Knight Frank 全球高端城市指数 · 虚线 = 全球平均 +2.6%",
@@ -618,12 +618,12 @@ window.PULSE_TR={
 "Состоятельные покупатели: Китай сокращается, Россия растёт, Запад — за крупными чеками",
 "Compradores con alto poder adquisitivo: China baja, Rusia sube y Occidente concentra los tickets altos"
 ],
-"The people who buy and rent upper-market homes are not the same as the headcount. REIC recorded <b class=\"num\">14,899</b> foreign condo transfers worth THB 60.92bn in 2025: units near the previous year, value down as the average ticket fell from THB 4.7m (2024) to about 4.1m (it peaked at THB 5.1m in 2023). China is still No. 1, but its share fell from 55% (2021) to 33% (2025) and its value dropped 30%. Russia is the fastest riser (+75.9% in value in H1 2026). US buyers pay the highest average ticket (THB 6.6m) and Indian buyers take the largest units (72 sq m on average).": [
-"购买和租用高端住宅的人与总人数统计不同。REIC 记录 2025 年外国人公寓过户 <b class=\"num\">14,899</b> 套，金额 609.2 亿泰铢：套数与上年相近，金额下降，因为平均单价从 470 万泰铢（2024）降至约 410 万（2023 年最高 510 万）。中国仍居第一，但占比从 55%（2021）降至 33%（2025），金额下降 30%。俄罗斯增长最快（2026 年上半年金额 +75.9%）。美国买家平均单价最高（660 万泰铢），印度买家购买的面积最大（平均 72 平方米）。",
-"고급 주택을 사고 빌리는 사람은 전체 인원 통계와 다릅니다. REIC는 2025년 외국인 콘도 이전 <b class=\"num\">14,899</b>세대, 609.2억 바트를 기록했습니다. 세대 수는 전년과 비슷했지만 평균 거래가가 470만 바트(2024)에서 약 410만 바트로 내려 금액이 줄었습니다(2023년 최고 510만). 중국은 여전히 1위지만 비중이 55%(2021)에서 33%(2025)로 줄고 금액은 30% 감소했습니다. 러시아가 가장 빠르게 늘었습니다(2026년 상반기 금액 +75.9%). 미국인 구매자의 평균 거래가가 가장 높고(660만 바트) 인도인은 가장 넓은 집을 삽니다(평균 72㎡).",
-"高級住宅を買い、借りる人は全体の人数とは別です。REICは2025年の外国人コンド移転を<b class=\"num\">14,899</b>戸、609.2億バーツと記録しました。戸数は前年並みでしたが、平均価格が470万バーツ（2024）から約410万バーツに下がり金額は減少（2023年に最高510万）。中国は今も1位ですが、シェアは55%（2021）から33%（2025）に下がり、金額は30%減りました。ロシアが最も伸びています（2026年上半期の金額+75.9%）。米国人の平均購入価格が最も高く（660万バーツ）、インド人が最も広い物件を買っています（平均72㎡）。",
-"Те, кто покупает и снимает премиальное жильё, — не те же люди, что в общей численности. REIC зафиксировал <b class=\"num\">14 899</b> переходов права на кондо к иностранцам на 60,92 млрд бат в 2025 году: число квартир около прошлогоднего, а сумма ниже, так как средний чек снизился с 4,7 млн бат (2024) до примерно 4,1 млн (пик — 5,1 млн в 2023). Китай всё ещё № 1, но его доля упала с 55% (2021) до 33% (2025), а сумма — на 30%. Быстрее всех растёт Россия (+75,9% по сумме в 1 п/г 2026). У американцев самый высокий средний чек (6,6 млн бат), а индийцы покупают самые большие квартиры (в среднем 72 м²).",
-"Quienes compran y alquilan vivienda de alto nivel no son los mismos que el total de población. REIC registró <b class=\"num\">14.899</b> transferencias de condominios a extranjeros por THB 60.920 millones en 2025: unidades similares al año anterior y menor valor, porque el ticket medio bajó de THB 4,7 millones (2024) a unos 4,1 millones (con un máximo de 5,1 millones en 2023). China sigue siendo n.º 1, pero su cuota cayó del 55% (2021) al 33% (2025) y su valor bajó un 30%. Rusia es la que más crece (+75,9% en valor en el 1S 2026). Los compradores de EE. UU. pagan el ticket medio más alto (THB 6,6 millones) y los indios compran las unidades más grandes (72 m² de media)."
+"The people who buy and rent upper-market homes are not the same as the headcount. REIC recorded <b class=\"num\">14,899</b> foreign condo transfers worth THB 60.92bn in 2025: units near the previous year, value down as the average ticket fell from THB 4.7m (2024) to about 4.1m (it peaked at THB 5.1m in 2023). China is still No. 1, but its share fell from 55% (2021) to 33% (2025) and its value dropped 30%. Russia is the biggest riser among the leading buyers (No. 2 by value, +49.6% in Q3 2026; units +53.9% over the first nine months), and India grew 66.6% from a smaller base. US buyers pay the highest average ticket (THB 6.6m) and Indian buyers take the largest units (72 sq m on average).": [
+"购买和租用高端住宅的人与总人数统计不同。REIC 记录 2025 年外国人公寓过户 <b class=\"num\">14,899</b> 套，金额 609.2 亿泰铢：套数与上年相近，金额下降，因为平均单价从 470 万泰铢（2024）降至约 410 万（2023 年最高 510 万）。中国仍居第一，但占比从 55%（2021）降至 33%（2025），金额下降 30%。俄罗斯是主要买家中增长最大的（金额排第二，2026 年第三季度 +49.6%；前九个月套数 +53.9%），印度从较小基数增长 66.6%。美国买家平均单价最高（660 万泰铢），印度买家购买的面积最大（平均 72 平方米）。",
+"고급 주택을 사고 빌리는 사람은 전체 인원 통계와 다릅니다. REIC는 2025년 외국인 콘도 이전 <b class=\"num\">14,899</b>세대, 609.2억 바트를 기록했습니다. 세대 수는 전년과 비슷했지만 평균 거래가가 470만 바트(2024)에서 약 410만 바트로 내려 금액이 줄었습니다(2023년 최고 510만). 중국은 여전히 1위지만 비중이 55%(2021)에서 33%(2025)로 줄고 금액은 30% 감소했습니다. 러시아는 주요 구매국 중 가장 크게 늘었고(금액 2위, 2026년 3분기 +49.6%, 1~9월 세대 수 +53.9%), 인도는 작은 기반에서 66.6% 늘었습니다. 미국인 구매자의 평균 거래가가 가장 높고(660만 바트) 인도인은 가장 넓은 집을 삽니다(평균 72㎡).",
+"高級住宅を買い、借りる人は全体の人数とは別です。REICは2025年の外国人コンド移転を<b class=\"num\">14,899</b>戸、609.2億バーツと記録しました。戸数は前年並みでしたが、平均価格が470万バーツ（2024）から約410万バーツに下がり金額は減少（2023年に最高510万）。中国は今も1位ですが、シェアは55%（2021）から33%（2025）に下がり、金額は30%減りました。主要な買い手の中でロシアの伸びが最大で（金額2位、2026年第3四半期+49.6%、1〜9月の戸数+53.9%）、インドは小さな基数から66.6%増えました。米国人の平均購入価格が最も高く（660万バーツ）、インド人が最も広い物件を買っています（平均72㎡）。",
+"Те, кто покупает и снимает премиальное жильё, — не те же люди, что в общей численности. REIC зафиксировал <b class=\"num\">14 899</b> переходов права на кондо к иностранцам на 60,92 млрд бат в 2025 году: число квартир около прошлогоднего, а сумма ниже, так как средний чек снизился с 4,7 млн бат (2024) до примерно 4,1 млн (пик — 5,1 млн в 2023). Китай всё ещё № 1, но его доля упала с 55% (2021) до 33% (2025), а сумма — на 30%. Среди крупных покупателей сильнее всех растёт Россия (№ 2 по сумме, +49,6% в 3 кв. 2026; число квартир +53,9% за девять месяцев), а Индия выросла на 66,6% с меньшей базы. У американцев самый высокий средний чек (6,6 млн бат), а индийцы покупают самые большие квартиры (в среднем 72 м²).",
+"Quienes compran y alquilan vivienda de alto nivel no son los mismos que el total de población. REIC registró <b class=\"num\">14.899</b> transferencias de condominios a extranjeros por THB 60.920 millones en 2025: unidades similares al año anterior y menor valor, porque el ticket medio bajó de THB 4,7 millones (2024) a unos 4,1 millones (con un máximo de 5,1 millones en 2023). China sigue siendo n.º 1, pero su cuota cayó del 55% (2021) al 33% (2025) y su valor bajó un 30%. Rusia es la que más crece entre los grandes compradores (n.º 2 por valor, +49,6% en el 3T 2026; unidades +53,9% en los primeros nueve meses) e India creció un 66,6% desde una base menor. Los compradores de EE. UU. pagan el ticket medio más alto (THB 6,6 millones) y los indios compran las unidades más grandes (72 m² de media)."
 ],
 "Foreign condo transfers, all Thailand": [
 "外国人公寓过户，全泰国",
@@ -646,12 +646,12 @@ window.PULSE_TR={
 "Покупатели по гражданству, 2025",
 "Compradores por nacionalidad, 2025"
 ],
-"Units transferred · tag = H1 2026 value change year on year, where published": [
-"过户套数 · 标签 = 2026 年上半年金额同比变化（如有公布）",
-"이전 세대 수 · 태그 = 2026년 상반기 금액 전년 대비(발표된 경우)",
-"移転戸数 · タグ = 2026年上半期の金額の前年比（公表がある場合）",
-"Квартир передано · метка — изменение суммы в 1 п/г 2026 г/г, если опубликовано",
-"Unidades transferidas · etiqueta = variación interanual del valor en el 1S 2026, si se publicó"
+"Units transferred · tag = Q3 2026 value change vs Q3 2025, where published": [
+"过户套数 · 标签 = 2026 年第三季度金额较 2025 年第三季度变化（如有公布）",
+"이전 세대 수 · 태그 = 2026년 3분기 금액 2025년 3분기 대비(발표된 경우)",
+"移転戸数 · タグ = 2026年第3四半期の金額の2025年第3四半期比（公表がある場合）",
+"Квартир передано · метка — изменение суммы в 3 кв. 2026 к 3 кв. 2025, если опубликовано",
+"Unidades transferidas · etiqueta = variación del valor del 3T 2026 frente al 3T 2025, si se publicó"
 ],
 "By province, 2025": [
 "按府划分，2025",
@@ -1892,12 +1892,12 @@ window.PULSE_TR={
 "Всё ещё № 1 в Чонбури, средний чек",
 "Sigue n.º 1 en Chonburi, tickets medios"
 ],
-"No. 2 by value H1 2026 (+75.9%) · ~25% of Phuket work permits": [
-"2026 年上半年金额第二（+75.9%）· 约占普吉工作许可 25%",
-"2026년 상반기 금액 2위(+75.9%) · 푸껫 취업허가의 약 25%",
-"2026年上半期の金額2位（+75.9%）· プーケットの就労許可の約25%",
-"№ 2 по сумме в 1 п/г 2026 (+75,9%) · ~25% разрешений на работу на Пхукете",
-"N.º 2 en valor 1S 2026 (+75,9%) · ~25% de los permisos de trabajo de Phuket"
+"No. 2 by value Q3 2026 (+49.6%) · ~25% of Phuket work permits": [
+"2026 年第三季度金额第二（+49.6%）· 约占普吉工作许可 25%",
+"2026년 3분기 금액 2위(+49.6%) · 푸껫 취업허가의 약 25%",
+"2026年第3四半期の金額2位（+49.6%）· プーケットの就労許可の約25%",
+"№ 2 по сумме в 3 кв. 2026 (+49,6%) · ~25% разрешений на работу на Пхукете",
+"N.º 2 en valor 3T 2026 (+49,6%) · ~25% de los permisos de trabajo de Phuket"
 ],
 "No. 2 in Chonburi": [
 "春武里第二",
@@ -2563,5 +2563,26 @@ window.PULSE_TR={
 "意味",
 "Значение",
 "Significado"
+],
+"10 Jan 2027": [
+"2027 年 1 月 10 日",
+"2027년 1월 10일",
+"2027年1月10日",
+"10 янв. 2027",
+"10 ene. 2027"
+],
+"THB 33.90/US$ (11 Dec 2026)": [
+"33.90 泰铢/美元（2026 年 12 月 11 日）",
+"33.90바트/미화(2026년 12월 11일)",
+"1米ドル33.90バーツ（2026年12月11日）",
+"33,90 бат за US$ (11 дек. 2026)",
+"THB 33,90/US$ (11 dic. 2026)"
+],
+"Knight Frank prime index updated to Q3 2026 (Manila +16.4% leads, Tokyo −4.6%, Bangkok +1.3%); REIC Q3 2026 foreign condo data (9M 2026: 9,618 units, THB 42.47bn; Russia +49.6% in value); baht THB 33.90/US$": [
+"Knight Frank 高端指数更新至 2026 年第三季度（马尼拉 +16.4% 居首，东京 −4.6%，曼谷 +1.3%）；REIC 2026 年第三季度外国人公寓数据（2026 年前九个月 9,618 套，424.7 亿泰铢；俄罗斯金额 +49.6%）；泰铢 33.90/美元",
+"Knight Frank 고급 주택 지수 2026년 3분기로 갱신(마닐라 +16.4% 1위, 도쿄 −4.6%, 방콕 +1.3%); REIC 2026년 3분기 외국인 콘도 데이터(2026년 1~9월 9,618세대, 424.7억 바트; 러시아 금액 +49.6%); 환율 달러당 33.90바트",
+"Knight Frankの高級住宅指数を2026年第3四半期に更新（マニラ+16.4%で首位、東京−4.6%、バンコク+1.3%）。REICの2026年第3四半期外国人コンドデータ（2026年1〜9月 9,618戸、424.7億バーツ、ロシアは金額+49.6%）。為替 1米ドル33.90バーツ",
+"Индекс Knight Frank обновлён до 3 кв. 2026 (лидер — Манила +16,4%, Токио −4,6%, Бангкок +1,3%); данные REIC по кондо иностранцев за 3 кв. 2026 (9 мес. 2026: 9 618 квартир, 42,47 млрд бат; Россия +49,6% по сумме); курс 33,90 бат за US$",
+"Índice prime de Knight Frank actualizado al 3T 2026 (Manila lidera con +16,4%, Tokio −4,6%, Bangkok +1,3%); datos de REIC de condominios extranjeros del 3T 2026 (9M 2026: 9.618 unidades, THB 42.470 millones; Rusia +49,6% en valor); baht a THB 33,90/US$"
 ]
 };
