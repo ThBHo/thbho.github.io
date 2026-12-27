@@ -1772,7 +1772,8 @@ const MONTH_ACCENT = [
   ["2027-08-08", "#7A2232"], // 戊申 burgundy
   ["2027-09-08", "#1F5E46"], // 己酉 forest green
   ["2027-10-08", "#7A2232"], // 庚戌 burgundy
-  ["2027-11-08", "#7A2232"]  // 辛亥 burgundy
+  ["2027-11-08", "#7A2232"], // 辛亥 burgundy
+  ["2027-12-07", "#A4472C"]  // 壬子 terracotta: warmth against a full Water month
 ];
 (() => {
   const today = new Date().toISOString().slice(0, 10);
